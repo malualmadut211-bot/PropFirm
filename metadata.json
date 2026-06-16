@@ -1,0 +1,6 @@
+{
+  "name": "Prop Firm Tracker",
+  "description": "Risk and trade management planner for prop firm challenges.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
